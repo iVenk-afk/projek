@@ -10,7 +10,7 @@ void main() {
   }
 
 //konversi nullable ke non nullble
-  String name = 'putri';
+  String name = 'Ivenk';
   String? nullableName = name;
 
   //int? nullableNumber;
@@ -31,4 +31,5 @@ void main() {
   //double? doubleNumber = intNumber?.toDouble();
 
   //print(doubleNumber);
+
 }
